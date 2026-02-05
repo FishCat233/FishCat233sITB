@@ -29,6 +29,14 @@
 			<HintPath>..\..\..\..\SteamLibrary\steamapps\common\Inside The Backrooms\BepInEx\interop\Il2Cppmscorlib.dll</HintPath>
 			<Private>False</Private>
 		</Reference>
+		<Reference Include="Mirror">
+		  <HintPath>..\..\..\..\SteamLibrary\steamapps\common\Inside The Backrooms\BepInEx\interop\Mirror.dll</HintPath>
+		  <Private>False</Private>
+		</Reference>
+		<Reference Include="Mirror.Components">
+		  <HintPath>..\..\..\..\SteamLibrary\steamapps\common\Inside The Backrooms\BepInEx\interop\Mirror.Components.dll</HintPath>
+		  <Private>False</Private>
+		</Reference>
 		<Reference Include="Unity.InputSystem">
 			<HintPath>..\..\..\..\SteamLibrary\steamapps\common\Inside The Backrooms\BepInEx\interop\Unity.InputSystem.dll</HintPath>
 			<Private>False</Private>
