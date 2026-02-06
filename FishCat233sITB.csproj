@@ -4,7 +4,7 @@
 		<TargetFramework>net6.0</TargetFramework>
 		<AssemblyName>top.whispery.fishcat233sitb</AssemblyName>
 		<Product>FishCat233sITB</Product>
-		<Version>0.0.1</Version>
+		<Version>0.0.2</Version>
 		<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
 		<LangVersion>latest</LangVersion>
 		<RestoreAdditionalProjectSources>
@@ -25,17 +25,21 @@
 			<HintPath>..\..\..\..\SteamLibrary\steamapps\common\Inside The Backrooms\BepInEx\interop\Assembly-CSharp.dll</HintPath>
 			<Private>False</Private>
 		</Reference>
+		<Reference Include="com.rlabrecque.steamworks.net">
+		  <HintPath>..\..\..\..\SteamLibrary\steamapps\common\Inside The Backrooms\BepInEx\interop\com.rlabrecque.steamworks.net.dll</HintPath>
+		  <Private>False</Private>
+		</Reference>
 		<Reference Include="Il2Cppmscorlib">
 			<HintPath>..\..\..\..\SteamLibrary\steamapps\common\Inside The Backrooms\BepInEx\interop\Il2Cppmscorlib.dll</HintPath>
 			<Private>False</Private>
 		</Reference>
 		<Reference Include="Mirror">
-		  <HintPath>..\..\..\..\SteamLibrary\steamapps\common\Inside The Backrooms\BepInEx\interop\Mirror.dll</HintPath>
-		  <Private>False</Private>
+			<HintPath>..\..\..\..\SteamLibrary\steamapps\common\Inside The Backrooms\BepInEx\interop\Mirror.dll</HintPath>
+			<Private>False</Private>
 		</Reference>
 		<Reference Include="Mirror.Components">
-		  <HintPath>..\..\..\..\SteamLibrary\steamapps\common\Inside The Backrooms\BepInEx\interop\Mirror.Components.dll</HintPath>
-		  <Private>False</Private>
+			<HintPath>..\..\..\..\SteamLibrary\steamapps\common\Inside The Backrooms\BepInEx\interop\Mirror.Components.dll</HintPath>
+			<Private>False</Private>
 		</Reference>
 		<Reference Include="Unity.InputSystem">
 			<HintPath>..\..\..\..\SteamLibrary\steamapps\common\Inside The Backrooms\BepInEx\interop\Unity.InputSystem.dll</HintPath>
